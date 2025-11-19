@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Actividad M2 L6</title>
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+
+    <!-- Bootstrap JS (incluye los plugins que dependen de jQuery en versiones antiguas, 
+         pero Bootstrap 5 usa JS puro y no requiere jQuery. Usaremos un tooltip de Bootstrap 5.) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script defer src="./script.js"></script>
+</head>
+<body class="p-4">
+
+    <h1>Actividad Modulo 2 Lección 6</h1>
+
+    <h3>Lista manipulada con jQuery</h3>
+    <ul id="mi-lista">
+        <li>Elemento 1</li>
+        <li>Elemento 2</li>
+        <li>Elemento 3</li>
+    </ul>
+
+    <button id="btn-toggle" class="btn btn-primary mt-2">Ocultar lista</button>
+
+    <hr class="my-4" />
+
+    <h3>Ejemplo de plugin: Tooltip de Bootstrap</h3>
+    <button id="btn-tooltip" type="button" class="btn btn-secondary" data-bs-toggle="tooltip" data-bs-title="Este es un tooltip usando un plugin de Bootstrap">Pon el cursor sobre el boton para ver tooltip</button>
+
+</body>
+</html>
